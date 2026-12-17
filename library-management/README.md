@@ -77,5 +77,3 @@ Library owns the mutable collections. A LinkedHashMap preserves catalog order, a
 ## Tests
 
 Run `make test` or compile as above and run `sh test.sh` with a POSIX shell and grep. The script drives Main, checks output counts and exits nonzero on failure. It covers searches, patron changes, duplicate and unavailable loans, invalid returns, stock protection, reborrowing, retained history, removal malformed input and stderr privacy.
-
-AI assistance was used to develop the code, tests and documentation.
